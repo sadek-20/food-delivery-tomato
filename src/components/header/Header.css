@@ -1,0 +1,60 @@
+/* Default (mobile-first) styles */
+.header-container {
+  height: 30vh; /* 30% of viewport height on mobile */
+  background: url("/header_img.png") no-repeat;
+  background-size: cover; /* Ensure the background image covers the entire header */
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: 10px;
+  max-width: 90%;
+  left: 5%;
+  top: 50%;
+  position: absolute;
+  padding: 0 15px;
+}
+
+.header-title {
+  font-size: max(6vw, 22px);
+  color: white;
+  font-weight: 500;
+}
+
+.header-description {
+  font-size: max(4vw, 12px);
+  color: white;
+  display: none;
+}
+
+.header-button {
+  font-size: max(2vw, 13px);
+  background-color: white;
+  color: #747474;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+/* Tablet and larger screen styles */
+@media (min-width: 768px) {
+  .header-container {
+    height: 80vh; /* 80% of viewport height on larger screens */
+    max-height: 600px; /* Max height on larger screens */
+  }
+
+  .header-description {
+    display: block; /* Show description on larger screens */
+  }
+  .header-content {
+    top: 20%; /* Adjust left margin for larger screens */
+  }
+}
